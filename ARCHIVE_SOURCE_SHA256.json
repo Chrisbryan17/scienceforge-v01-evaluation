@@ -1,0 +1,33 @@
+{
+  "archive": "ScienceForge-v0.1-Verified-Evidence.zip",
+  "files": {
+    "DESIGN.md": "57ce721990ae569784ae9720da056f4486e39d4f33fa70a294e5f52fd3ac1d21",
+    "HISTORICAL_README.md": "2fcd710971201d0450f8b21ea39c15bc7d2972c343816e429f8146f5580ce8e3",
+    "Proof.lean": "2af60684b79af8915a35e336bdcb35ca12fac9882ee06e623073dfa50a49ef67",
+    "TraceCertificates.lean": "67f431d9183e2d94f74b37bad909a0483e5ca0899a4ea2ad0c7928125132ef71",
+    "audit.py": "430f03ef20926d5d649f4621d148745aede713fd5983ac8b5c684e1e77491cc8",
+    "campaign.py": "4d0711fa787013c25085d3f575caacc3b316f806033f2b689e29e3e2b3c5c371",
+    "certify.py": "471cce7a93c767a4a4ea0002991d14c4fb291ee304546763ec30dac617fab8c7",
+    "crosscheck.py": "4d006e30f11e9a49b82585814fc3cace8999c76610132dc010fc3f950b040076",
+    "distill.py": "014f401e42e711bdb4f0d91325930f097a99fd6a098fa3f8fb74b9bd90bc5adb",
+    "distilled/results.json": "0f53da1bf0f77b758f567a2a0333f0c2daafe4daf3c60bbbe954a37a60f940e5",
+    "exact_policy.py": "0d103d0065eaebe336916f55a50268f82cee5bef290009eb18337016bd5530da",
+    "finetune.py": "2ecd04f20661b6a32443540dda34afb3cc455e763de0be45e78dc69147cd6f74",
+    "finetuned/results.json": "7d6788a2249fbeb7a140938cec182ae60a7c6c61485f2a0b99316fc7bba4a299",
+    "independent.py": "223d96bccc81a6d7da4e4bf33362366adb71e2560108ae9c59e5773bce652c69",
+    "large/results.json": "4abd857372411486b82aa49b611e2162753208ed5f6af98131a9ae9a9c9d4470",
+    "receipts/audit.json": "416a733a760133bf7c04847b841a6d6a7f4a8c200ccb40441887c2e5813adc73",
+    "receipts/exact-ceiling.json": "272ab6484499d174f01e0c93839b42adae08d966ae9aa3e7a9eb433003a14037",
+    "receipts/exact-policy.json": "3ab3f3cc4211fc276a640614608af154c7c6e12a56ccd30bc28c09aa25153382",
+    "receipts/independent-exact-policy.json": "13306c543aad1a71ddc9a0c0f48574e671410358799d95deb894574b0bdd0be3",
+    "receipts/results.json": "7d9c5092833b4b3ee76547ae7d229f35ef0d0dc5f99288325729eee6b87c0e88",
+    "replay_large.py": "b086818f1164869fd6b37ca5bc3a9db3a391b62f38baf46029932d737c7e21c0",
+    "scienceforge.py": "64bf3b7076cb2cb53c317ef9eaf2fac66b978b0b67843ca521b1eedf9febf51d",
+    "test_no_oracle.py": "2726dbde483be674b5c4ed175aef874bf01787ada11e717e2c7762fc271594cb",
+    "test_scienceforge.py": "e445324a89e34124b26c37646c5d5e5e22317f9edccd50a52ad166ebf66c0439"
+  },
+  "original_path_map": {
+    "HISTORICAL_README.md": "README.md"
+  },
+  "sha256": "e7582f1090773b7305eb929de83f5162214e53c72cd8e78b2722c78e662e82da"
+}

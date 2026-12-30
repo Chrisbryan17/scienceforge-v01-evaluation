@@ -1,0 +1,5 @@
+# Public-snapshot scope (private release candidate)
+
+Source-level tests: python -m unittest -v test_scienceforge; lean Proof.lean / TraceCertificates.lean with compatible Lean. The test_no_oracle.py test requires withheld original models and cannot run in this snapshot. All models/frozen weights, raw JSONL traces, private runner and logs withheld. The original frozen benchmark and heldout predictions cannot be reproduced from this snapshot alone. Exact aggregate receipts include failed distillation/fine-tuning; both initial RL models beat greedy but neither beats exact Bayes planning. This is a finite toy static response-law benchmark, not general scientific discovery.
+
+Original README and source remain byte-identical to their archive. Historical README reproduction instructions refer to the complete private artifact, not to this intentionally incomplete source-only snapshot. Archive SHA256: `e7582f1090773b7305eb929de83f5162214e53c72cd8e78b2722c78e662e82da`. No source tuning or new training was performed for this packaging task.
